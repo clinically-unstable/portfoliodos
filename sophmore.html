@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sophomore Year – Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="sophStyle.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        .year-header {
+            background: #ffffff;
+            border: 1px solid #dde3ec;
+            border-radius: 10px;
+            padding: 1.5rem 2rem;
+            margin: 2rem auto;
+            max-width: 75%;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+            text-align: center;
+        }
+        .year-header h1 {
+            font-size: 1.25rem;
+            font-weight: 500;
+            color: #2c3e60;
+            margin: 0;
+        }
+        .project-section {
+            display: flex;
+            justify-content: center;
+            padding: 1.5rem 2rem;
+        }
+        .project-card {
+            background: #ffffff;
+            border: 1px solid #dde3ec;
+            border-radius: 10px;
+            padding: 2rem 2.5rem;
+            width: 90%;
+            max-width: 1000px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+        }
+        .project-card h2 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #1a1a2e;
+            margin-bottom: 0.5rem;
+        }
+        .project-card p {
+            font-size: 0.95rem;
+            color: #4a5568;
+            margin-bottom: 1.25rem;
+        }
+        .unity-wrapper {
+            border: 1px solid #dde3ec;
+            border-radius: 8px;
+            overflow: hidden;
+            background: #1a1a2e;
+            position: relative;
+        }
+        #unity-container {
+            width: 100%;
+            position: relative;
+        }
+        #unity-canvas {
+            display: block;
+            width: 100% !important;
+            height: auto !important;
+            aspect-ratio: 16/9;
+        }
+        #unity-loading-bar {
+            display: none;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+        }
+        #unity-logo {
+            width: 154px;
+            height: 130px;
+            background: url('anirvinyassuggestionpandabuild/TemplateData/unity-logo-dark.png') no-repeat center;
+            background-size: contain;
+            margin: 0 auto 1rem;
+        }
+        #unity-progress-bar-empty {
+            width: 200px;
+            height: 18px;
+            background: url('anirvinyassuggestionpandabuild/TemplateData/progress-bar-empty-dark.png') no-repeat center;
+            background-size: cover;
+            margin: 0 auto;
+        }
+        #unity-progress-bar-full {
+            width: 0%;
+            height: 100%;
+            background: url('anirvinyassuggestionpandabuild/TemplateData/progress-bar-full-dark.png') no-repeat left;
+            background-size: cover;
+        }
+        #unity-warning {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 10;
+        }
+        #unity-footer {
+            background: #1a1a2e;
+            padding: 0.4rem 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        #unity-logo-title-footer {
+            width: 80px;
+            height: 30px;
+            background: url('anirvinyassuggestionpandabuild/TemplateData/unity-logo-title-footer.png') no-repeat center;
+            background-size: contain;
+        }
+        #unity-build-title {
+            color: #e0e0e0;
+            font-size: 0.85rem;
+        }
+        #unity-fullscreen-button {
+            width: 28px;
+            height: 28px;
+            background: url('anirvinyassuggestionpandabuild/TemplateData/fullscreen-button.png') no-repeat center;
+            background-size: contain;
+            cursor: pointer;
+        }
+        .tag {
+            display: inline-block;
+            background: #eef1fb;
+            color: #3a5bd9;
+            border-radius: 5px;
+            font-size: 0.78rem;
+            font-weight: 500;
+            padding: 0.2rem 0.6rem;
+            margin-right: 0.4rem;
+            margin-bottom: 0.75rem;
+        }
+    </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="https://github.com/clinically-unstable">My Github</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Freshman Year</a></li>
+          <li class="nav-item"><a class="nav-link active" href="sophmore.html">Sophomore Year</a></li>
+          <li class="nav-item"><a class="nav-link" href="junior.html">Junior Year</a></li>
+          <li class="nav-item"><a class="nav-link" href="senior.html">Senior Year</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="year-header">
+    <h1>Sophomore year focused on C++, Python, Game Design, and 2D/3D modeling</h1>
+  </div>
+
+  <div class="project-section">
+    <div class="project-card">
+      <h2>Pandamonium</h2>
+      <span class="tag">TSA Competition</span>
+      <span class="tag">Game Design</span>
+      <span class="tag">Unity</span>
+      <p>Pandamonium is our TSA team's project for the Video Game Design competition. Play it below.</p>
+      <div class="unity-wrapper">
+        <div id="unity-container">
+          <canvas id="unity-canvas" tabindex="-1"></canvas>
+          <div id="unity-loading-bar">
+            <div id="unity-logo"></div>
+            <div id="unity-progress-bar-empty">
+              <div id="unity-progress-bar-full"></div>
+            </div>
+          </div>
+          <div id="unity-warning"></div>
+        </div>
+        <div id="unity-footer">
+          <div id="unity-logo-title-footer"></div>
+          <div id="unity-build-title">Pandamonium</div>
+          <div id="unity-fullscreen-button"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="project-section">
+    <div class="project-card">
+      <h2>Cat Game</h2>
+      <span class="tag">C++</span>
+      <span class="tag">Python</span>
+      <p>A project I made in both of my computer science classes, built in C++ and Python.</p>
+    </div>
+  </div>
+
+  <script>
+    var buildUrl = "anirvinyassuggestionpandabuild/Build";
+    var loaderUrl = buildUrl + "/anirvinyassuggestionpandabuild.loader.js";
+    var config = {
+      arguments: [],
+      dataUrl: buildUrl + "/anirvinyassuggestionpandabuild.data.unityweb",
+      frameworkUrl: buildUrl + "/anirvinyassuggestionpandabuild.framework.js.unityweb",
+      codeUrl: buildUrl + "/anirvinyassuggestionpandabuild.wasm.unityweb",
+      streamingAssetsUrl: "anirvinyassuggestionpandabuild/StreamingAssets",
+      companyName: "DefaultCompany",
+      productName: "CrossyToad",
+      productVersion: "0.1",
+      showBanner: function(msg, type) {
+        var warningBanner = document.querySelector("#unity-warning");
+        var div = document.createElement('div');
+        div.innerHTML = msg;
+        warningBanner.appendChild(div);
+        if (type == 'error') div.style = 'background: red; padding: 10px;';
+        else {
+          if (type == 'warning') div.style = 'background: yellow; padding: 10px;';
+          setTimeout(function() { warningBanner.removeChild(div); }, 5000);
+        }
+      }
+    };
+
+    document.querySelector("#unity-loading-bar").style.display = "block";
+
+    var script = document.createElement("script");
+    script.src = loaderUrl;
+    script.onload = function() {
+      createUnityInstance(document.querySelector("#unity-canvas"), config, function(progress) {
+        document.querySelector("#unity-progress-bar-full").style.width = 100 * progress + "%";
+      }).then(function(unityInstance) {
+        document.querySelector("#unity-loading-bar").style.display = "none";
+        document.querySelector("#unity-fullscreen-button").onclick = function() {
+          unityInstance.SetFullscreen(1);
+        };
+      }).catch(function(message) {
+        alert(message);
+      });
+    };
+    document.body.appendChild(script);
+  </script>
+</body>
+</html>
